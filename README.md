@@ -1,4 +1,4 @@
-![snake gif](https://github.com/M4RKUS28/M4RKUS28/blob/output/github-snake-dark.svg)
+![snake gif]([https://github.com/M4RKUS28/M4RKUS28/blob/output/github-snake.svg%20dist/github-snake-dark.svg](https://github.com/M4RKUS28/M4RKUS28/blob/output/github-snake.svg%20dist/github-snake-dark.svg))
 
 # 💫 About Me:
 🔭 I’m currently working on: Completing my Bachelor's in business informatics at TUM, focusing on the intersection of technology and business, with a growing interest in artificial intelligence, robotics, and intelligent autonomous systems.<br>
